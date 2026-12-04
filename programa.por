@@ -238,6 +238,32 @@ programa
    funcao exibir_menu_pagamento(){
 
   }
+funcao exibir_nota_fiscal(){
+    // 3. NOTA FISCAL DETALHADA
+			limpa()
+			escreva("========================================\n")
+			escreva("🧾 NOTA FISCAL - LOJA VIRTUAL 🧾\n")
+			escreva("========================================\n")
+			escreva("Itens comprados:\n")
+
+			se (qtd_carrinho_prod1 > 0) {
+				escreva("- ", qtd_carrinho_prod1, "x Camisa Esportiva = R$ ", (qtd_carrinho_prod1 * preco_prod1), "\n")
+			}
+			se (qtd_carrinho_prod2 > 0) {
+				escreva("- ", qtd_carrinho_prod2, "x Boné Casual = R$ ", (qtd_carrinho_prod2 * preco_prod2), "\n")
+			}
+			se (qtd_carrinho_prod3 > 0) {
+				escreva("- ", qtd_carrinho_prod3, "x Tênis de Corrida = R$ ", (qtd_carrinho_prod3 * preco_prod3), "\n")
+			}
+
+			escreva("----------------------------------------\n")
+			escreva("Valor total bruto: R$ ", valor_total_bruto, "\n")
+			escreva("Desconto aplicado: R$ ", valor_desconto, "\n")
+			escreva("Valor final a pagar: R$ ", valor_final, "\n")
+			escreva("========================================\n")
+			escreva("Obrigado por comprar conosco!\n")
+  }
+  
 
 
 
