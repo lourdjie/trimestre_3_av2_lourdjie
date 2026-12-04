@@ -219,25 +219,7 @@ programa
 					
 					escreva("\nPressione ENTER para voltar ao menu...")
 					leia(tecla_pausa)
-          }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+          }-
 	funcao inicio(){
 		
 		// 1. LAÇO PRINCIPAL DO SISTEMA
