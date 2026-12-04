@@ -263,17 +263,9 @@ funcao exibir_nota_fiscal(){
 			escreva("========================================\n")
 			escreva("Obrigado por comprar conosco!\n")
   }
-  
+   funcao listar_itens_comprados(){
 
-
-
-        
-
-
-
-
-
-
+  }
 	funcao inicio(){
 		
 		// 1. LAÇO PRINCIPAL DO SISTEMA
