@@ -235,6 +235,9 @@ programa
 			escreva("Escolha uma opção: ")
 			leia(opcao_menu_principal)
   }
+   funcao exibir_menu_pagamento(){
+
+  }
 
 
 
